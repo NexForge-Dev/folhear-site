@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Apagar a conta do Folhear</title>
+<meta name="theme-color" content="#f7fafe" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#182438" media="(prefers-color-scheme:dark)">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="largura">
+<a class="marca" href="index.html"><svg viewBox="20 14 68 68" aria-hidden="true"><rect width="68" height="68" x="20" y="14" rx="16" fill="#173F8C"/><path fill="#F2F8FF" d="M54 46C48 40 39 38 30 39V69C39 68 48 70 54 76Z"/><path fill="#C9DFFB" d="M54 46C60 40 69 38 78 39V69C69 68 60 70 54 76Z"/><path fill="none" stroke="#8FC3FF" stroke-width="3.4" stroke-linecap="round" d="M42 33V29M48 34V24M54 36V20M60 34V24M66 33V29"/><path fill="none" stroke="#1F55B5" stroke-width="1.8" stroke-linecap="round" d="M36 47C40 47 44 48 48 50M36 54C40 54 44 55 48 57M36 61C40 61 44 62 48 64M72 47C68 47 64 48 60 50M72 54C68 54 64 55 60 57M72 61C68 61 64 62 60 64"/></svg>Folhear</a>
+<nav class="paginas" aria-label="Páginas"><a href="index.html"><span>Início</span></a><a href="privacidade.html"><span>Privacidade</span></a><a href="termos.html"><span>Termos</span></a><a href="apagar-conta.html" aria-current="page"><span>Apagar a conta</span></a></nav>
+</div></header>
+<main id="conteudo" tabindex="-1">
+<div class="largura">
+<div class="titulo">
+<h1>Apagar a conta do Folhear</h1>
+<div class="aviso perigo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 2.5 20h19zM12 10v4.5M12 17.4v.1"/></svg><p><strong>Não dá para desfazer.</strong> Se você ainda tem tempo de Pro, ele é perdido. Para receber de volta uma compra feita há menos de 7 dias, peça antes no app, em Ajustes &gt; Plano.</p></div>
+</div>
+<div class="exclusao">
+<div class="folha">
+<section>
+<h2>Some do servidor</h2>
+<ul>
+<li>E-mail e nome</li>
+<li>Lista de livros e onde você parou</li>
+<li>Histórico</li>
+<li>Bibliotecas e marcações</li>
+</ul>
+</section>
+<section>
+<h2>Continua no celular</h2>
+<p>Os livros que estão no celular continuam lá.</p>
+</section>
+<section>
+<h2>Fica guardado</h2>
+<p>Ficam só o registro das compras, sem o seu nome nem o seu e-mail, e um código embaralhado que impede repetir os 7 dias grátis.</p>
+</section>
+</div>
+<div>
+<form id="pedir" class="cartao">
+<p class="passo">Passo 1 de 2</p>
+<h2>Confirme que a conta é sua</h2>
+<p>Enviamos um código para o e-mail da conta. Nada é apagado neste passo.</p>
+<label>E-mail da conta<input id="email" type="email" autocomplete="email" required maxlength="200"></label>
+<button>Enviar código</button>
+</form>
+<form id="apagar" class="cartao" hidden>
+<p class="passo">Passo 2 de 2</p>
+<h2>Digite o código para apagar</h2>
+<p>Se houver uma conta com este e-mail, o código de 8 números chega em instantes.</p>
+<label>Código<input id="codigo" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{8}" maxlength="8" required></label>
+<button>Apagar a conta para sempre</button>
+<button type="button" class="fraco" id="voltar">Voltar</button>
+</form>
+<p id="recado" role="status"></p>
+</div>
+</div>
+</div>
+</main>
+<footer class="base"><div class="largura">
+<p class="contato">Contato: <a href="mailto:folhear00@gmail.com">folhear00@gmail.com</a></p>
+<nav class="paginas" aria-label="Páginas, no rodapé"><a href="index.html"><span>Início</span></a><a href="privacidade.html"><span>Privacidade</span></a><a href="termos.html"><span>Termos</span></a><a href="apagar-conta.html" aria-current="page"><span>Apagar a conta</span></a></nav>
+</div></footer>
+<script src="config.js"></script><script src="apagar-conta.js"></script>
+</body>
+</html>
