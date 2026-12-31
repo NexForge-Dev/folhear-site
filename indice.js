@@ -1,5 +1,5 @@
-// Índice de Privacidade e Termos: aberto na tela larga, recolhido no celular, e marca a seção que está sendo lida.
-// Sem este arquivo o índice continua funcionando, só que começa recolhido.
+// Index of the Privacy and Terms pages: open on wide screens, collapsed on phones, and marks the section being read.
+// Without this file the index still works, it just starts collapsed.
 (() => {
   const caixa = document.querySelector(".indice details"), larga = matchMedia("(min-width:940px)");
   const ajustar = () => { caixa.open = larga.matches; };
@@ -11,7 +11,7 @@
     const fim = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
     const alvo = secoes.findIndex((s) => "#" + s.id === location.hash);
     let i = secoes.findLastIndex((s) => s.getBoundingClientRect().top <= innerHeight * .3);
-    // No fim da página as últimas seções não chegam ao alto: vale a que a pessoa escolheu.
+    // At the end of the page the last sections never reach the top: the one the person chose wins.
     if (fim && alvo > i) i = alvo;
     const novo = links[Math.max(i, 0)];
     if (novo === marcado) return;

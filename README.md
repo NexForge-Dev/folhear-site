@@ -10,8 +10,9 @@ Live site: https://nexforge-dev.github.io/folhear-site/
 | `privacidade.html` | Privacy policy |
 | `termos.html` | Terms of use |
 | `apagar-conta.html` | Account deletion request |
+| `parar-emails.html` | Stops the tips and offers by e-mail (opened from the e-mail) |
 
-The pages are plain HTML, CSS and JavaScript, with no build step, no cookies and no trackers. They follow the visitor's light or dark theme. The content is written in Brazilian Portuguese, the language of the app's users.
+The pages are plain HTML, CSS and JavaScript, with no build step, no cookies and no trackers. They follow the visitor's light or dark theme. The content is in Brazilian Portuguese; the page that stops the e-mails also speaks English and Spanish.
 
 ## Running locally
 
