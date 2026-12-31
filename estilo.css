@@ -124,6 +124,7 @@ a:hover{text-decoration-thickness:2px}
 .plano h3{font-size:1.625rem}
 .plano .preco{display:flex;align-items:baseline;gap:.4em;min-height:2.75rem;margin-top:6px}
 .plano.pro .preco strong{font:600 2.25rem/1.2 var(--serifa)}
+.plano .nota{margin-top:4px;color:var(--suave)}
 .plano ul{list-style:none;padding:0;margin-top:20px}
 .plano li{padding:11px 0;border-top:1px solid var(--linha);line-height:1.45}
 .compra{display:grid;gap:12px 24px;margin-top:36px}
