@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://*.supabase.co http://127.0.0.1:*; base-uri 'none'; form-action 'none'">
+<title>Painel do Folhear</title>
+<meta name="theme-color" content="#f7fafe">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="painel.css">
+<script src="painel.js"></script>
+</head>
+<body>
+<header class="topo"><div class="largura">
+<h1 class="marca"><img src="icone.svg" alt="" width="36" height="36">Painel do Folhear</h1>
+<button type="button" class="tema" id="tema" aria-label="Mudar o tema">
+<svg class="lua" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+<svg class="sol" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M18.7 5.3l-1.5 1.5M6.8 17.2l-1.5 1.5"/></svg>
+</button>
+<div class="comandos" id="comandos" hidden>
+<label class="mes"><span>Mês</span><select id="mes"></select></label>
+<button type="button" class="contorno" id="atualizar">Atualizar</button>
+<button type="button" class="contorno" id="sair">Sair</button>
+</div>
+</div></header>
+<main class="largura">
+<noscript><p class="recado">O painel precisa do JavaScript ligado no navegador.</p></noscript>
+<p class="recado" id="demo" hidden>Demonstração: os números e as pessoas são inventados. Qualquer código de 6 números abre.</p>
+<form id="entrar" class="cartao entrada" hidden>
+<p id="explica" hidden>Para liberar este aparelho, digite a sua palavra-passe. Ela só é pedida na primeira vez, depois de 90 dias sem entrar ou quando você a trocar.</p>
+<label for="codigo" id="rotulo">Código</label>
+<div class="segredo"><input id="codigo" name="password" type="password" inputmode="numeric" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required><button type="button" class="fraco mostrar" aria-pressed="false">Mostrar</button></div>
+<button class="cheio">Entrar</button>
+<button type="button" class="fraco outro" id="outro" hidden>Voltar ao código</button>
+</form>
+<p class="recado erro" id="recado" role="status"></p>
+<div id="dados" hidden></div>
+</main>
+<script src="config.js"></script>
+</body>
+</html>
