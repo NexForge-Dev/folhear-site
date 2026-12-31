@@ -31,6 +31,7 @@
 <li>Lista de livros e onde você parou</li>
 <li>Histórico</li>
 <li>Bibliotecas e marcações</li>
+<li>Dias de uso</li>
 </ul>
 </section>
 <section>
@@ -39,7 +40,8 @@
 </section>
 <section>
 <h2>Fica guardado</h2>
-<p>Fica só um código embaralhado do e-mail, que impede repetir o teste grátis.</p>
+<p>No servidor fica só um código embaralhado do e-mail, que impede repetir o teste grátis e mantém o seu pedido de não contarmos os seus dias de uso, se você fez um.</p>
+<p>A cópia dos e-mails que enviamos sai da nossa caixa em até 12 meses.</p>
 </section>
 </div>
 <div>
@@ -54,7 +56,7 @@
 <p class="passo">Passo 2 de 2</p>
 <h2>Digite o código para apagar</h2>
 <p>Se houver uma conta com este e-mail, o código de 8 números chega em instantes.</p>
-<label>Código<input id="codigo" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{8}" maxlength="8" required></label>
+<label>Código<input id="codigo" inputmode="numeric" autocomplete="one-time-code" pattern="\D*(\d\D*){8}" title="São 8 números" maxlength="40" required></label>
 <button>Apagar a conta para sempre</button>
 <button type="button" class="fraco" id="voltar">Voltar</button>
 </form>
